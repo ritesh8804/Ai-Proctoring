@@ -1,0 +1,237 @@
+2025-11-04 09:48:09,099 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.50, Yaw: -45.3°, Pitch: -149.5°, Roll: 151.9°, Duration: 2207.8466415405273ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:09,364 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.46, Yaw: -50.4°, Pitch: -173.2°, Roll: -9.3°, Duration: 2664.771556854248ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:09,617 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 38.89, Yaw: -44.9°, Pitch: -148.9°, Roll: 151.6°, Duration: 2923.6807823181152ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:09,881 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.87, Yaw: -48.5°, Pitch: -172.4°, Roll: -10.0°, Duration: 3172.149181365967ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:10,164 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 22.15, Yaw: -44.2°, Pitch: -148.1°, Roll: 151.1°, Duration: 3481.9109439849854ms, Confidence: 0.92, Likely_FP: False
+2025-11-04 09:48:13,630 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 37.11, Yaw: 27.4°, Pitch: 179.8°, Roll: -7.2°, Duration: 2066.727638244629ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:13,944 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 35.06, Yaw: 32.8°, Pitch: 177.9°, Roll: -6.8°, Duration: 2392.88330078125ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:14,620 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.04, Yaw: 31.1°, Pitch: 179.6°, Roll: -6.9°, Duration: 2748.8958835601807ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:15,167 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 26.69, Yaw: 30.7°, Pitch: 179.1°, Roll: -6.0°, Duration: 3576.8442153930664ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:48:15,401 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 18.54, Yaw: 36.1°, Pitch: 179.1°, Roll: -6.2°, Duration: 3852.0596027374268ms, Confidence: 0.77, Likely_FP: False
+2025-11-04 09:48:19,120 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.40, Yaw: 32.5°, Pitch: 179.4°, Roll: -6.8°, Duration: 2066.4281845092773ms, Confidence: 0.68, Likely_FP: False
+2025-11-04 09:48:19,464 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.32, Yaw: 30.9°, Pitch: -179.7°, Roll: -7.0°, Duration: 2416.2397384643555ms, Confidence: 0.68, Likely_FP: False
+2025-11-04 09:48:19,812 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.69, Yaw: 41.5°, Pitch: -158.3°, Roll: -171.9°, Duration: 2762.4423503875732ms, Confidence: 0.70, Likely_FP: False
+2025-11-04 09:48:20,147 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.70, Yaw: 32.1°, Pitch: 179.7°, Roll: -7.0°, Duration: 3095.585823059082ms, Confidence: 0.70, Likely_FP: False
+2025-11-04 09:48:21,004 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.69, Yaw: 31.3°, Pitch: -179.7°, Roll: -6.6°, Duration: 3548.1700897216797ms, Confidence: 0.70, Likely_FP: False
+2025-11-04 09:48:21,261 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 16.60, Yaw: 31.5°, Pitch: -179.2°, Roll: -6.8°, Duration: 4213.309526443481ms, Confidence: 0.69, Likely_FP: False
+2025-11-04 09:49:00,286 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.20, Yaw: -37.7°, Pitch: -178.3°, Roll: -0.4°, Duration: 2079.8163414001465ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:00,626 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.22, Yaw: -40.0°, Pitch: -179.0°, Roll: 0.3°, Duration: 2430.732488632202ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:00,975 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 26.09, Yaw: -40.5°, Pitch: -178.1°, Roll: 0.1°, Duration: 2777.7562141418457ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:01,324 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 19.29, Yaw: -37.5°, Pitch: -179.0°, Roll: 0.1°, Duration: 3132.220506668091ms, Confidence: 0.80, Likely_FP: False
+2025-11-04 09:49:06,237 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.68, Yaw: 27.4°, Pitch: -179.6°, Roll: -3.9°, Duration: 2043.1368350982666ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:06,633 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.05, Yaw: 28.4°, Pitch: -179.0°, Roll: -3.7°, Duration: 2430.846691131592ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:07,113 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 28.93, Yaw: 28.6°, Pitch: -177.8°, Roll: -3.6°, Duration: 2942.4290657043457ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:07,466 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 24.79, Yaw: 29.1°, Pitch: -179.5°, Roll: -4.5°, Duration: 3255.8393478393555ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:08,800 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 24.04, Yaw: -33.8°, Pitch: -178.0°, Roll: 1.8°, Duration: 3629.751682281494ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:09,134 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.55, Yaw: 29.9°, Pitch: -179.6°, Roll: -4.1°, Duration: 4989.073276519775ms, Confidence: 0.73, Likely_FP: False
+2025-11-04 09:49:18,824 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.38, Yaw: 28.9°, Pitch: -177.1°, Roll: -1.9°, Duration: 14656.779050827026ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 09:49:19,112 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.29, Yaw: 27.2°, Pitch: -177.7°, Roll: -1.2°, Duration: 14989.424705505371ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 09:49:19,472 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.34, Yaw: 31.7°, Pitch: -178.9°, Roll: -1.9°, Duration: 15319.735288619995ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 09:49:19,967 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.40, Yaw: 30.3°, Pitch: -178.3°, Roll: -1.8°, Duration: 15661.848545074463ms, Confidence: 0.73, Likely_FP: False
+2025-11-04 09:49:20,555 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.42, Yaw: 29.1°, Pitch: -178.2°, Roll: -1.3°, Duration: 16166.465520858765ms, Confidence: 0.73, Likely_FP: False
+2025-11-04 09:49:20,891 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 17.43, Yaw: 29.3°, Pitch: -178.3°, Roll: -0.5°, Duration: 16736.735582351685ms, Confidence: 0.73, Likely_FP: False
+2025-11-04 09:49:21,154 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 24.06, Yaw: -36.6°, Pitch: -179.5°, Roll: 5.3°, Duration: 17012.028694152832ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:21,382 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 24.19, Yaw: 31.8°, Pitch: -178.8°, Roll: -1.9°, Duration: 17253.024339675903ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:21,611 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 24.32, Yaw: 32.0°, Pitch: -179.2°, Roll: -1.5°, Duration: 17483.61825942993ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:21,862 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 28.70, Yaw: -38.0°, Pitch: -178.0°, Roll: 4.7°, Duration: 17732.685804367065ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 09:49:22,262 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 25.22, Yaw: 32.2°, Pitch: -178.2°, Roll: -1.0°, Duration: 18074.24306869507ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:29:23,869 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.89, Yaw: 29.5°, Pitch: -179.1°, Roll: -9.1°, Duration: 3084.653615951538ms, Confidence: 0.44, Likely_FP: False
+2025-11-04 10:29:24,238 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 36.06, Yaw: 28.6°, Pitch: -179.7°, Roll: -8.9°, Duration: 3435.192823410034ms, Confidence: 0.45, Likely_FP: False
+2025-11-04 10:29:24,583 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 36.14, Yaw: 31.6°, Pitch: -180.0°, Roll: -9.2°, Duration: 3786.62109375ms, Confidence: 0.45, Likely_FP: False
+2025-11-04 10:29:24,956 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.40, Yaw: 30.3°, Pitch: 179.5°, Roll: -9.3°, Duration: 4142.8163051605225ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 10:29:25,277 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.77, Yaw: 30.2°, Pitch: 179.1°, Roll: -9.2°, Duration: 4477.7092933654785ms, Confidence: 0.38, Likely_FP: False
+2025-11-04 10:31:27,273 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.52, Left: 0.45, Right: 1.11, Duration: 2744.398355484009ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:31:27,668 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.53, Left: 0.40, Right: 0.98, Duration: 3097.949266433716ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:31:27,972 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.43, Left: 0.00, Right: -0.03, Duration: 3445.39475440979ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:31:28,312 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.37, Left: -0.08, Right: -0.13, Duration: 3794.2519187927246ms, Confidence: 0.93, Likely_FP: False
+2025-11-04 10:31:28,716 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.33, Left: -0.13, Right: -0.03, Duration: 4144.733905792236ms, Confidence: 0.84, Likely_FP: False
+2025-11-04 10:37:31,142 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.50, Left: -0.33, Right: -0.50, Duration: 3493.657112121582ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:37:31,545 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.39, Left: 0.05, Right: -0.04, Duration: 4515.52152633667ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:37:31,752 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.34, Left: -0.08, Right: 0.04, Duration: 4732.33437538147ms, Confidence: 0.84, Likely_FP: False
+2025-11-04 10:38:50,041 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.61, Left: -0.77, Right: -0.17, Duration: 2766.1209106445312ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:50,382 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: -1.21, Right: -0.30, Duration: 3100.9654998779297ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:50,807 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.59, Left: -1.46, Right: -0.11, Duration: 3450.0491619110107ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:51,107 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.66, Left: -1.41, Right: -0.07, Duration: 3801.73921585083ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:51,435 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.66, Left: -0.80, Right: -0.33, Duration: 4151.402711868286ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:51,773 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.72, Left: -1.22, Right: -0.30, Duration: 4499.932289123535ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:52,141 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.70, Left: -1.00, Right: -0.27, Duration: 4835.529565811157ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:52,511 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.67, Left: -1.00, Right: -0.26, Duration: 5183.550596237183ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:52,805 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.65, Left: -1.00, Right: -0.33, Duration: 5531.798839569092ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:53,135 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: -0.09, Right: -0.36, Duration: 5865.350008010864ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:53,530 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.52, Left: -0.50, Right: -0.40, Duration: 6202.178478240967ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:53,826 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.47, Left: -0.45, Right: -0.30, Duration: 6545.428991317749ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:54,209 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.45, Left: -0.80, Right: -0.25, Duration: 6900.197744369507ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:38:54,587 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.46, Left: -1.16, Right: -0.30, Duration: 7251.862287521362ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:54,590 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 57.78, Yaw: 65.0°, Pitch: -145.8°, Roll: -164.1°, Duration: 3100.459575653076ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 10:38:54,899 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.51, Left: -0.80, Right: -0.11, Duration: 7618.399381637573ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:54,901 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 57.84, Yaw: 70.7°, Pitch: -168.2°, Roll: -178.4°, Duration: 3466.996669769287ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 10:38:55,233 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.55, Left: -1.19, Right: -0.18, Duration: 7951.436519622803ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:55,236 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 57.79, Yaw: 70.3°, Pitch: -166.2°, Roll: -176.6°, Duration: 3800.0338077545166ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 10:38:55,588 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.59, Left: -0.98, Right: -0.14, Duration: 8300.201654434204ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:55,590 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 52.42, Yaw: 69.3°, Pitch: -167.8°, Roll: -179.2°, Duration: 4148.798942565918ms, Confidence: 0.66, Likely_FP: False
+2025-11-04 10:38:55,946 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.62, Left: -1.18, Right: -0.21, Duration: 8630.21993637085ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:55,948 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.48, Yaw: 69.4°, Pitch: -169.6°, Roll: -179.5°, Duration: 4478.8172245025635ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:38:56,268 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.56, Left: -0.66, Right: -0.14, Duration: 8983.999252319336ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:56,272 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.35, Yaw: 68.6°, Pitch: -168.0°, Roll: -178.8°, Duration: 4832.59654045105ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:38:56,605 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: -1.00, Right: -0.14, Duration: 9317.919969558716ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:56,606 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.05, Yaw: 69.7°, Pitch: -168.6°, Roll: -179.2°, Duration: 5166.51725769043ms, Confidence: 0.55, Likely_FP: False
+2025-11-04 10:38:56,950 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: -1.18, Right: -0.21, Duration: 9667.02914237976ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:56,953 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.08, Yaw: 69.2°, Pitch: -165.8°, Roll: -176.1°, Duration: 5515.626430511475ms, Confidence: 0.55, Likely_FP: False
+2025-11-04 10:38:57,297 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.62, Left: -1.44, Right: 0.10, Duration: 10018.640041351318ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:57,299 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.10, Yaw: 70.6°, Pitch: -166.5°, Roll: -174.3°, Duration: 5867.237329483032ms, Confidence: 0.55, Likely_FP: False
+2025-11-04 10:38:57,646 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.57, Left: -0.73, Right: 0.10, Duration: 10367.156982421875ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:57,648 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 39.42, Yaw: 64.2°, Pitch: -169.3°, Roll: -175.3°, Duration: 6215.754270553589ms, Confidence: 0.49, Likely_FP: False
+2025-11-04 10:38:58,014 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.50, Left: -0.11, Right: 0.00, Duration: 10718.162775039673ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:58,015 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 40.34, Yaw: 21.7°, Pitch: -174.7°, Roll: -8.6°, Duration: 6566.760063171387ms, Confidence: 0.50, Likely_FP: False
+2025-11-04 10:38:58,354 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.45, Left: 0.39, Right: 0.27, Duration: 11068.326950073242ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:58,356 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.08, Yaw: -41.6°, Pitch: -172.0°, Roll: -7.6°, Duration: 6916.924238204956ms, Confidence: 0.40, Likely_FP: False
+2025-11-04 10:38:58,696 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.48, Left: 0.44, Right: 1.26, Duration: 11417.850732803345ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:58,698 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 43.06, Yaw: -49.7°, Pitch: -159.4°, Roll: 160.3°, Duration: 7266.448020935059ms, Confidence: 0.54, Likely_FP: False
+2025-11-04 10:38:59,052 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: 0.39, Right: 2.06, Duration: 11767.521381378174ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:59,053 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 50.28, Yaw: -53.9°, Pitch: -165.1°, Roll: 162.8°, Duration: 7616.118669509888ms, Confidence: 0.63, Likely_FP: False
+2025-11-04 10:38:59,506 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.70, Left: 0.35, Right: 1.70, Duration: 12117.54846572876ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:59,507 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 54.92, Yaw: -55.9°, Pitch: -164.7°, Roll: 163.2°, Duration: 7966.145753860474ms, Confidence: 0.69, Likely_FP: False
+2025-11-04 10:38:59,759 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.83, Left: 0.44, Right: 0.95, Duration: 12480.665683746338ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:38:59,760 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 57.44, Yaw: -56.5°, Pitch: -166.5°, Roll: 163.8°, Duration: 8329.262971878052ms, Confidence: 0.72, Likely_FP: False
+2025-11-04 10:39:00,087 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.78, Left: 0.56, Right: 9.67, Duration: 12800.999879837036ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:00,090 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 58.14, Yaw: -58.4°, Pitch: -170.7°, Roll: 165.9°, Duration: 8649.59716796875ms, Confidence: 0.73, Likely_FP: False
+2025-11-04 10:39:00,451 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.19, Left: 0.48, Right: 5.27, Duration: 13150.366306304932ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:00,453 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 56.99, Yaw: -58.6°, Pitch: -166.0°, Roll: 162.8°, Duration: 8998.963594436646ms, Confidence: 0.71, Likely_FP: False
+2025-11-04 10:39:00,808 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.41, Left: 0.50, Right: 4.16, Duration: 13484.569787979126ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:00,810 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.62, Yaw: -58.9°, Pitch: -167.7°, Roll: 163.8°, Duration: 9333.16707611084ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:39:01,124 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.59, Left: 0.25, Right: 3.58, Duration: 13834.678411483765ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:01,125 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.82, Yaw: -59.9°, Pitch: -161.7°, Roll: 159.8°, Duration: 9683.275699615479ms, Confidence: 0.60, Likely_FP: False
+2025-11-04 10:39:01,444 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.84, Left: 0.42, Right: 3.54, Duration: 14167.908191680908ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:01,447 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 43.47, Yaw: 42.9°, Pitch: -163.9°, Roll: 179.1°, Duration: 10016.505479812622ms, Confidence: 0.54, Likely_FP: False
+2025-11-04 10:39:01,805 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.39, Left: 0.45, Right: 5.27, Duration: 14512.985706329346ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:01,807 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.40, Yaw: -61.6°, Pitch: -163.8°, Roll: 162.6°, Duration: 10361.58299446106ms, Confidence: 0.42, Likely_FP: False
+2025-11-04 10:39:02,165 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.48, Left: 0.35, Right: 6.26, Duration: 14868.267059326172ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:02,510 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.68, Left: 0.38, Right: 6.26, Duration: 15219.491481781006ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:02,845 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.96, Left: 0.43, Right: 6.26, Duration: 15567.424774169922ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:03,196 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.28, Left: 0.38, Right: 6.71, Duration: 15916.09811782837ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:03,565 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.29, Left: 0.45, Right: 5.38, Duration: 16268.072366714478ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:03,903 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.96, Left: 0.33, Right: 3.05, Duration: 16619.492769241333ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:04,245 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.05, Left: 0.40, Right: 7.07, Duration: 16951.777458190918ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:04,632 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.12, Left: 0.31, Right: 7.16, Duration: 17300.73642730713ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:04,946 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.38, Left: 0.47, Right: 9.19, Duration: 17654.750108718872ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:05,281 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.55, Left: 0.42, Right: 7.07, Duration: 17999.74822998047ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:05,655 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.94, Left: 0.37, Right: 6.93, Duration: 18336.76838874817ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:06,013 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.90, Left: 0.39, Right: 6.71, Duration: 18684.06844139099ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:06,014 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 54.04, Yaw: -61.4°, Pitch: -166.5°, Roll: 165.3°, Duration: 3116.6436672210693ms, Confidence: 0.68, Likely_FP: False
+2025-11-04 10:39:06,404 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.69, Left: 0.37, Right: 5.01, Duration: 19049.217462539673ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:06,406 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.93, Yaw: -61.0°, Pitch: -166.4°, Roll: 165.2°, Duration: 3481.792688369751ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:39:06,650 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.57, Left: 0.35, Right: 8.04, Duration: 19370.124340057373ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:06,653 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.78, Yaw: 44.4°, Pitch: -161.6°, Roll: -176.6°, Duration: 3802.699565887451ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:39:07,042 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.32, Left: 0.55, Right: 4.47, Duration: 19719.148635864258ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:07,044 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 54.26, Yaw: -59.0°, Pitch: -166.3°, Roll: 166.1°, Duration: 4151.723861694336ms, Confidence: 0.68, Likely_FP: False
+2025-11-04 10:39:07,345 - INFO - GAZE VIOLATION - User: current_user, Deviation: 3.01, Left: 0.35, Right: 3.79, Duration: 20067.13604927063ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:07,347 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.29, Yaw: -59.6°, Pitch: -164.3°, Roll: 166.7°, Duration: 4499.711275100708ms, Confidence: 0.67, Likely_FP: False
+2025-11-04 10:39:07,696 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.97, Left: 0.37, Right: 6.36, Duration: 20416.966915130615ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:07,696 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 51.03, Yaw: -62.7°, Pitch: -163.6°, Roll: 164.2°, Duration: 4849.542140960693ms, Confidence: 0.64, Likely_FP: False
+2025-11-04 10:39:08,064 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.88, Left: 0.29, Right: 4.16, Duration: 20767.180681228638ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 10:39:08,067 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 53.05, Yaw: 44.7°, Pitch: -163.4°, Roll: -178.8°, Duration: 5199.755907058716ms, Confidence: 0.66, Likely_FP: False
+2025-11-04 10:39:08,398 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.07, Left: -0.16, Right: -0.18, Duration: 21119.82011795044ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:39:08,399 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 49.62, Yaw: -37.2°, Pitch: -174.4°, Roll: -0.0°, Duration: 5552.395343780518ms, Confidence: 0.62, Likely_FP: False
+2025-11-04 10:39:08,767 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.60, Left: -0.19, Right: -0.13, Duration: 21469.661235809326ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:39:08,769 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.61, Yaw: 29.9°, Pitch: -179.6°, Roll: -5.5°, Duration: 5902.236461639404ms, Confidence: 0.60, Likely_FP: False
+2025-11-04 10:39:09,122 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.20, Left: -0.11, Right: -0.03, Duration: 21819.92769241333ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:39:09,124 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.95, Yaw: 32.4°, Pitch: -178.0°, Roll: -7.1°, Duration: 6252.502918243408ms, Confidence: 0.57, Likely_FP: False
+2025-11-04 10:39:09,514 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.55, Left: -0.19, Right: -0.03, Duration: 22167.46234893799ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 10:39:09,516 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.00, Yaw: 31.2°, Pitch: -179.0°, Roll: -6.8°, Duration: 6600.037574768066ms, Confidence: 0.59, Likely_FP: False
+2025-11-04 10:39:09,811 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.69, Yaw: 28.7°, Pitch: -178.2°, Roll: -6.6°, Duration: 6935.621023178101ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 10:39:10,161 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.08, Yaw: 27.0°, Pitch: -178.1°, Roll: -6.1°, Duration: 7283.08629989624ms, Confidence: 0.56, Likely_FP: False
+2025-11-04 10:39:10,512 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 42.20, Yaw: 27.4°, Pitch: -177.4°, Roll: -5.6°, Duration: 7634.98067855835ms, Confidence: 0.53, Likely_FP: False
+2025-11-04 10:39:10,877 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 41.04, Yaw: 26.3°, Pitch: -175.3°, Roll: -5.8°, Duration: 7967.023611068726ms, Confidence: 0.51, Likely_FP: False
+2025-11-04 10:39:12,719 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 36.94, Yaw: 25.7°, Pitch: -176.8°, Roll: -6.3°, Duration: 9751.005411148071ms, Confidence: 0.46, Likely_FP: False
+2025-11-04 10:39:13,012 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.65, Yaw: 26.8°, Pitch: -177.0°, Roll: -5.7°, Duration: 10117.766380310059ms, Confidence: 0.38, Likely_FP: False
+2025-11-04 14:06:26,341 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.35, Yaw: 10.4°, Pitch: -172.7°, Roll: -1.1°, Duration: 7742.857456207275ms, Confidence: 0.57, Likely_FP: False
+2025-11-04 14:06:26,667 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 41.67, Yaw: 28.4°, Pitch: -177.3°, Roll: -2.2°, Duration: 8093.558549880981ms, Confidence: 0.52, Likely_FP: False
+2025-11-04 14:06:26,965 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 37.74, Yaw: 31.2°, Pitch: -178.3°, Roll: -2.6°, Duration: 8407.468318939209ms, Confidence: 0.47, Likely_FP: False
+2025-11-04 14:06:27,307 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.43, Yaw: 33.0°, Pitch: -179.3°, Roll: -3.4°, Duration: 8749.035835266113ms, Confidence: 0.42, Likely_FP: False
+2025-11-04 14:06:27,687 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.98, Yaw: 31.4°, Pitch: -178.6°, Roll: -3.1°, Duration: 9099.6994972229ms, Confidence: 0.41, Likely_FP: False
+2025-11-04 14:06:28,022 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.92, Yaw: 28.6°, Pitch: -177.8°, Roll: -2.6°, Duration: 9447.471618652344ms, Confidence: 0.42, Likely_FP: False
+2025-11-04 14:06:28,363 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.50, Yaw: 30.8°, Pitch: -179.0°, Roll: -3.5°, Duration: 9786.121606826782ms, Confidence: 0.42, Likely_FP: False
+2025-11-04 14:06:28,715 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.17, Yaw: 29.5°, Pitch: -178.0°, Roll: -2.7°, Duration: 10133.710622787476ms, Confidence: 0.40, Likely_FP: False
+2025-11-04 14:16:42,193 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.15, Left: 0.17, Right: 1.12, Duration: 2530.585289001465ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:16:42,475 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.98, Left: 0.12, Right: 0.45, Duration: 2798.3689308166504ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:42,720 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.80, Left: 0.20, Right: 0.67, Duration: 3053.7354946136475ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:42,962 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.78, Left: 0.25, Right: 1.39, Duration: 3300.0783920288086ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:42,964 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 36.36, Yaw: -53.6°, Pitch: -176.6°, Roll: -5.4°, Duration: 3025.876045227051ms, Confidence: 0.45, Likely_FP: False
+2025-11-04 14:16:43,226 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.58, Left: 0.25, Right: 1.19, Duration: 3561.4707469940186ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:43,481 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.63, Left: 0.28, Right: 1.54, Duration: 3812.532663345337ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:43,719 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.65, Left: 0.28, Right: 0.47, Duration: 4056.093215942383ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:44,066 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.65, Left: 0.12, Right: 0.74, Duration: 4405.703783035278ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:44,308 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.50, Left: 0.04, Right: -0.04, Duration: 4645.190238952637ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:16:44,550 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.37, Left: 0.18, Right: 0.00, Duration: 4889.68825340271ms, Confidence: 0.92, Likely_FP: False
+2025-11-04 14:16:49,005 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.79, Yaw: -36.5°, Pitch: 176.2°, Roll: -1.2°, Duration: 3025.703191757202ms, Confidence: 0.56, Likely_FP: False
+2025-11-04 14:16:49,300 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.24, Yaw: -38.6°, Pitch: 177.3°, Roll: -1.1°, Duration: 3325.66499710083ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 14:16:49,515 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.10, Yaw: -37.9°, Pitch: 176.4°, Roll: -1.5°, Duration: 3539.708137512207ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 14:16:49,749 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 43.86, Yaw: -37.0°, Pitch: 177.0°, Roll: -2.2°, Duration: 3760.422706604004ms, Confidence: 0.55, Likely_FP: False
+2025-11-04 14:25:45,705 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 39.63, Yaw: -41.3°, Pitch: -175.2°, Roll: -0.2°, Duration: 539675.253868103ms, Confidence: 0.50, Likely_FP: False
+2025-11-04 14:25:45,711 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 38.20, Yaw: 35.9°, Pitch: -160.8°, Roll: -176.6°, Duration: 539675.253868103ms, Confidence: 0.48, Likely_FP: False
+2025-11-04 14:25:46,038 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.80, Yaw: -33.5°, Pitch: -172.1°, Roll: 171.9°, Duration: 540007.1122646332ms, Confidence: 0.39, Likely_FP: False
+2025-11-04 14:41:35,671 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.57, Left: 0.33, Right: 0.79, Duration: 2566.7104721069336ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:41:35,932 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.54, Left: 0.36, Right: 0.65, Duration: 2822.634220123291ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:41:36,160 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.52, Left: 0.27, Right: 0.52, Duration: 3062.460422515869ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:41:36,390 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.48, Left: 0.27, Right: 0.47, Duration: 3292.0634746551514ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:41:36,623 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.43, Left: 0.24, Right: 0.37, Duration: 3523.4105587005615ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:41:36,873 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.35, Left: 0.27, Right: -0.11, Duration: 3753.7477016448975ms, Confidence: 0.89, Likely_FP: False
+2025-11-04 14:48:47,484 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.68, Left: 0.26, Right: 3.80, Duration: 2673.2139587402344ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:47,771 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.98, Left: 0.47, Right: 3.61, Duration: 2943.2570934295654ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:48,040 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.42, Left: 0.77, Right: 4.74, Duration: 3210.503339767456ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:48,042 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 44.60, Yaw: -33.7°, Pitch: -170.5°, Roll: 169.2°, Duration: 3210.503339767456ms, Confidence: 0.56, Likely_FP: False
+2025-11-04 14:48:48,356 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.88, Left: 0.41, Right: 4.47, Duration: 3536.419153213501ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:48,359 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.07, Yaw: -37.3°, Pitch: -166.5°, Roll: 165.1°, Duration: 3536.419153213501ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 14:48:48,651 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.42, Left: 0.29, Right: 5.37, Duration: 3842.1709537506104ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:48,651 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.27, Yaw: 46.9°, Pitch: -169.3°, Roll: -177.8°, Duration: 3842.1709537506104ms, Confidence: 0.57, Likely_FP: False
+2025-11-04 14:48:48,911 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.70, Left: 0.55, Right: 6.33, Duration: 4092.808246612549ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:48,913 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 49.46, Yaw: -70.3°, Pitch: -155.7°, Roll: 161.7°, Duration: 4092.808246612549ms, Confidence: 0.62, Likely_FP: False
+2025-11-04 14:48:49,168 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.54, Left: 0.25, Right: 2.21, Duration: 4344.919919967651ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:49,170 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 51.02, Yaw: -70.2°, Pitch: -173.0°, Roll: 173.9°, Duration: 4344.919919967651ms, Confidence: 0.64, Likely_FP: False
+2025-11-04 14:48:49,436 - INFO - GAZE VIOLATION - User: current_user, Deviation: 2.21, Left: 0.18, Right: 2.00, Duration: 4611.669540405273ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 14:48:49,438 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 49.88, Yaw: -68.4°, Pitch: -172.9°, Roll: 176.1°, Duration: 4611.669540405273ms, Confidence: 0.62, Likely_FP: False
+2025-11-04 14:48:49,699 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.76, Left: 0.23, Right: 0.20, Duration: 4873.589992523193ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:49,701 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.09, Yaw: -68.5°, Pitch: -176.9°, Roll: -179.0°, Duration: 4873.589992523193ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 14:48:49,982 - INFO - GAZE VIOLATION - User: current_user, Deviation: 1.27, Left: 0.35, Right: 0.42, Duration: 5142.994165420532ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:49,985 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 37.96, Yaw: -50.3°, Pitch: 158.5°, Roll: 18.6°, Duration: 5142.994165420532ms, Confidence: 0.47, Likely_FP: False
+2025-11-04 14:48:50,319 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.77, Left: -0.14, Right: 1.74, Duration: 5427.421808242798ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:50,321 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 30.97, Yaw: -44.7°, Pitch: 166.8°, Roll: 22.1°, Duration: 5427.421808242798ms, Confidence: 0.39, Likely_FP: False
+2025-11-04 14:48:50,610 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.57, Left: 0.26, Right: -0.18, Duration: 5755.471467971802ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:50,612 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 33.85, Yaw: 8.7°, Pitch: -175.1°, Roll: 14.7°, Duration: 5755.471467971802ms, Confidence: 0.42, Likely_FP: False
+2025-11-04 14:48:50,871 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.39, Left: 0.26, Right: 0.14, Duration: 6042.542457580566ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:50,872 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.53, Yaw: -12.2°, Pitch: -177.5°, Roll: 9.9°, Duration: 6042.542457580566ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 14:48:51,128 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.38, Left: 0.22, Right: -0.09, Duration: 6296.8199253082275ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 14:48:51,130 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.47, Yaw: -26.5°, Pitch: -176.9°, Roll: 11.1°, Duration: 6296.8199253082275ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 14:48:51,380 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.34, Left: 0.34, Right: -0.04, Duration: 6558.627367019653ms, Confidence: 0.85, Likely_FP: False
+2025-11-04 14:48:51,382 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.77, Yaw: -19.3°, Pitch: -174.9°, Roll: 12.3°, Duration: 6558.627367019653ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 14:48:51,700 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 35.06, Yaw: -17.6°, Pitch: -178.1°, Roll: 11.0°, Duration: 6804.292917251587ms, Confidence: 0.44, Likely_FP: False
+2025-11-04 15:42:02,686 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.43, Left: -0.63, Right: -0.28, Duration: 2986.736297607422ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:02,953 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.44, Left: -0.57, Right: -0.17, Duration: 3256.6206455230713ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:02,953 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.71, Yaw: 46.7°, Pitch: -168.2°, Roll: 4.2°, Duration: 3256.6206455230713ms, Confidence: 0.57, Likely_FP: False
+2025-11-04 15:42:03,210 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.48, Left: -1.15, Right: -0.17, Duration: 3507.4496269226074ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:03,213 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.38, Yaw: 49.7°, Pitch: -163.3°, Roll: 7.2°, Duration: 3507.4496269226074ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 15:42:03,469 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.51, Left: -0.90, Right: -0.33, Duration: 3768.357992172241ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:03,470 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.54, Yaw: 51.3°, Pitch: -158.2°, Roll: 11.8°, Duration: 3768.357992172241ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 15:42:03,950 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.50, Left: -0.60, Right: -0.22, Duration: 4249.461889266968ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:03,953 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 46.71, Yaw: 55.9°, Pitch: -163.4°, Roll: -168.5°, Duration: 4249.461889266968ms, Confidence: 0.58, Likely_FP: False
+2025-11-04 15:42:04,276 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.50, Left: -0.63, Right: -0.27, Duration: 4505.436420440674ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:04,297 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.04, Yaw: 58.7°, Pitch: -161.3°, Roll: -169.4°, Duration: 4505.436420440674ms, Confidence: 0.59, Likely_FP: False
+2025-11-04 15:42:04,565 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.47, Left: -0.18, Right: 0.25, Duration: 4864.068984985352ms, Confidence: 0.95, Likely_FP: False
+2025-11-04 15:42:04,567 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.95, Yaw: 46.5°, Pitch: -167.4°, Roll: 2.6°, Duration: 4864.068984985352ms, Confidence: 0.44, Likely_FP: False
+2025-11-04 15:42:04,815 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.39, Left: -0.42, Right: 0.15, Duration: 5114.011526107788ms, Confidence: 0.95, Likely_FP: True
+2025-11-04 15:42:04,817 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.65, Yaw: 46.2°, Pitch: -170.3°, Roll: 2.0°, Duration: 5114.011526107788ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 15:42:05,072 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.33, Left: -0.31, Right: 0.25, Duration: 5370.237350463867ms, Confidence: 0.82, Likely_FP: True
+2025-11-04 15:42:05,074 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.32, Yaw: 47.0°, Pitch: -171.8°, Roll: 0.9°, Duration: 5370.237350463867ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 15:42:05,330 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.30, Left: -0.43, Right: 0.12, Duration: 5621.460199356079ms, Confidence: 0.76, Likely_FP: True
+2025-11-04 15:42:11,222 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 34.14, Yaw: -37.1°, Pitch: -158.8°, Roll: 170.5°, Duration: 3069.457769393921ms, Confidence: 0.43, Likely_FP: False
+2025-11-04 15:42:11,518 - INFO - GAZE VIOLATION - User: current_user, Deviation: 0.33, Left: -0.13, Right: 0.00, Duration: 2524.059772491455ms, Confidence: 0.82, Likely_FP: False
+2025-11-04 15:42:11,520 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 39.86, Yaw: 39.6°, Pitch: -173.7°, Roll: -1.7°, Duration: 3377.379894256592ms, Confidence: 0.50, Likely_FP: False
+2025-11-04 15:42:11,802 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 43.32, Yaw: 39.9°, Pitch: -172.7°, Roll: -2.4°, Duration: 3660.3097915649414ms, Confidence: 0.54, Likely_FP: False
+2025-11-04 15:42:12,067 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 45.91, Yaw: 39.8°, Pitch: -172.6°, Roll: -3.6°, Duration: 3931.788921356201ms, Confidence: 0.57, Likely_FP: False
+2025-11-04 15:42:12,349 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.74, Yaw: 37.9°, Pitch: -173.0°, Roll: -4.2°, Duration: 4203.742265701294ms, Confidence: 0.60, Likely_FP: False
+2025-11-04 15:42:12,625 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 48.22, Yaw: 37.4°, Pitch: -170.5°, Roll: -3.5°, Duration: 4476.414203643799ms, Confidence: 0.60, Likely_FP: False
+2025-11-04 15:42:12,903 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 48.82, Yaw: 38.9°, Pitch: -170.3°, Roll: -3.8°, Duration: 4752.769231796265ms, Confidence: 0.61, Likely_FP: False
+2025-11-04 15:42:13,189 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 50.17, Yaw: 42.5°, Pitch: -172.5°, Roll: -5.6°, Duration: 5044.1529750823975ms, Confidence: 0.63, Likely_FP: False
+2025-11-04 15:42:13,538 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 47.68, Yaw: 40.4°, Pitch: -170.6°, Roll: -4.7°, Duration: 5341.774463653564ms, Confidence: 0.60, Likely_FP: False
+2025-11-04 15:42:13,833 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 40.36, Yaw: 38.7°, Pitch: -170.3°, Roll: -4.5°, Duration: 5682.355642318726ms, Confidence: 0.50, Likely_FP: False
+2025-11-04 15:42:14,121 - INFO - HEAD MOVEMENT VIOLATION - User: current_user, Std: 32.86, Yaw: 34.8°, Pitch: -169.0°, Roll: -4.4°, Duration: 5968.077182769775ms, Confidence: 0.41, Likely_FP: False
